@@ -1,0 +1,6 @@
+/engine-q4e/build/
+/engine-q4e/build-p5000/
+/engine-q4e/build-f16/
+*.o
+__pycache__/
+*.pyc
